@@ -1,0 +1,226 @@
+export const translations = {
+  en: {
+    // Header
+    universityName: "Egypt-Japan University",
+    portalName: "Student Affairs Portal",
+    login: "Login",
+    register: "Register",
+    loginWithSIS: "Login with SIS",
+
+    // Hero Section
+    studentServicesPortal: "Student Services Portal",
+    welcomeTitle: "Welcome to Student Affairs Services Portal",
+    welcomeDescription:
+      "Access all your academic services in one place. From document requests to fee management, we've streamlined the process to serve you better.",
+    getStarted: "Get Started",
+
+    // Services
+    availableServices: "Available Services",
+    servicesDescription:
+      "Choose from our comprehensive range of student services designed to support your academic journey",
+    accessService: "Access Service",
+
+    // Service Items
+    appealsAndFees: "Appeals & Fees",
+    appealsDescription: "Submit appeals and manage registration fees with official documentation",
+    academicRecords: "Academic Records",
+    academicDescription: "Access your official academic statements and grade reports",
+    documentServices: "Document Services",
+    documentDescription: "Request certified copies and official university documents",
+    cardReplacement: "Card Replacement",
+    cardDescription: "Replace lost university ID cards and health insurance cards",
+    graduationServices: "Graduation Services",
+    graduationDescription: "Access graduation certificates and related documentation",
+    supportCenter: "Support Center",
+    supportDescription: "Get help with any student affairs related questions or issues",
+
+    // Features
+    registrationCertification: "Registration certification",
+    statementStamped: "Statement stamped with seal",
+    feeManagement: "Fee management",
+    gradeStatements: "Grade statements",
+    eagleStamped: "Eagle stamped documents",
+    academicTranscripts: "Academic transcripts",
+    trueCopy: "True copy certification",
+    officialSeals: "Official seals",
+    documentVerification: "Document verification",
+    universityIdCards: "University ID cards",
+    healthInsuranceCards: "Health insurance cards",
+    quickProcessing: "Quick processing",
+    graduationCertificates: "Graduation certificates",
+    officialVerification: "Official verification",
+    digitalCopies: "Digital copies",
+    support24_7: "24/7 support",
+    expertAssistance: "Expert assistance",
+    quickResolution: "Quick resolution",
+
+    // How it Works
+    howItWorks: "How It Works",
+    howItWorksDescription: "Follow these simple steps to access any of our student services",
+    step1Title: "Register or Login",
+    step1Description: "Create an account or sign in to access services",
+    step2Title: "Choose Service",
+    step2Description: "Select the desired service from our comprehensive list",
+    step3Title: "Fill Information",
+    step3Description: "Provide accurate details for your request",
+    step4Title: "Make Payment",
+    step4Description: "Complete secure payment for applicable services",
+    step5Title: "Receive Documents",
+    step5Description: "Get your documents in paper or electronic form",
+
+    // Contact
+    needHelp: "Need Help?",
+    supportTeamDescription: "Our support team is here to assist you with any questions or issues",
+    emailSupport: "Email Support",
+    phoneSupport: "Phone Support",
+    officeHours: "Office Hours",
+    availableDuringOfficeHours: "Available during office hours",
+    officeHoursTime: "Sunday - Thursday, 9 AM - 4 PM",
+    contactSupport: "Contact Support",
+
+    // Login & Register Forms
+    email: "Email",
+    password: "Password",
+    confirmPassword: "Confirm Password",
+    fullName: "Full Name",
+    studentId: "Student ID",
+    phoneNumber: "Phone Number",
+    forgotPassword: "Forgot Password?",
+    dontHaveAccount: "Don't have an account?",
+    alreadyHaveAccount: "Already have an account?",
+    signUp: "Sign Up",
+    signIn: "Sign In",
+    createAccount: "Create Account",
+    loginToAccount: "Login to Your Account",
+    welcomeBack: "Welcome Back",
+    joinUs: "Join Us Today",
+    enterEmail: "Enter your email address",
+    enterPassword: "Enter your password",
+    enterFullName: "Enter your full name",
+    enterStudentId: "Enter your student ID",
+    enterPhoneNumber: "Enter your phone number",
+    confirmYourPassword: "Confirm your password",
+    loginDescription: "Access your student portal to manage your academic services and documents.",
+    registerDescription: "Create your account to access all student services and manage your academic journey.",
+    orContinueWith: "Or continue with",
+    sisLogin: "SIS Login",
+    backToHome: "Back to Home",
+
+    // Footer
+    universityFullName: "Egypt-Japan University of Science and Technology",
+    copyright: "© 2024 Egypt-Japan University. All rights reserved. | Student Affairs Portal",
+  },
+  ar: {
+    // Header
+    universityName: "الجامعة المصرية اليابانية",
+    portalName: "بوابة شؤون الطلاب",
+    login: "تسجيل الدخول",
+    register: "إنشاء حساب",
+    loginWithSIS: "تسجيل الدخول بنظام SIS",
+
+    // Hero Section
+    studentServicesPortal: "بوابة الخدمات الطلابية",
+    welcomeTitle: "مرحباً بكم في بوابة خدمات شؤون الطلاب",
+    welcomeDescription:
+      "احصل على جميع خدماتك الأكاديمية في مكان واحد. من طلبات الوثائق إلى إدارة الرسوم، لقد قمنا بتبسيط العملية لخدمتك بشكل أفضل.",
+    getStarted: "ابدأ الآن",
+
+    // Services
+    availableServices: "الخدمات المتاحة",
+    servicesDescription: "اختر من مجموعتنا الشاملة من الخدمات الطلابية المصممة لدعم رحلتك الأكاديمية",
+    accessService: "الوصول للخدمة",
+
+    // Service Items
+    appealsAndFees: "الطعون والرسوم",
+    appealsDescription: "تقديم الطعون وإدارة رسوم التسجيل مع الوثائق الرسمية",
+    academicRecords: "السجلات الأكاديمية",
+    academicDescription: "الوصول إلى كشوف درجاتك الرسمية وتقارير الدرجات",
+    documentServices: "خدمات الوثائق",
+    documentDescription: "طلب نسخ مصدقة ووثائق جامعية رسمية",
+    cardReplacement: "استبدال البطاقات",
+    cardDescription: "استبدال بطاقات الهوية الجامعية المفقودة وبطاقات التأمين الصحي",
+    graduationServices: "خدمات التخرج",
+    graduationDescription: "الوصول إلى شهادات التخرج والوثائق ذات الصلة",
+    supportCenter: "مركز الدعم",
+    supportDescription: "احصل على المساعدة في أي أسئلة أو مشاكل متعلقة بشؤون الطلاب",
+
+    // Features
+    registrationCertification: "شهادة التسجيل",
+    statementStamped: "كشف مختوم بالختم",
+    feeManagement: "إدارة الرسوم",
+    gradeStatements: "كشوف الدرجات",
+    eagleStamped: "وثائق مختومة بالنسر",
+    academicTranscripts: "كشوف الدرجات الأكاديمية",
+    trueCopy: "صورة طبق الأصل مصدقة",
+    officialSeals: "أختام رسمية",
+    documentVerification: "التحقق من الوثائق",
+    universityIdCards: "بطاقات الهوية الجامعية",
+    healthInsuranceCards: "بطاقات التأمين الصحي",
+    quickProcessing: "معالجة سريعة",
+    graduationCertificates: "شهادات التخرج",
+    officialVerification: "التحقق الرسمي",
+    digitalCopies: "نسخ رقمية",
+    support24_7: "دعم على مدار الساعة",
+    expertAssistance: "مساعدة خبراء",
+    quickResolution: "حل سريع",
+
+    // How it Works
+    howItWorks: "كيف يعمل",
+    howItWorksDescription: "اتبع هذه الخطوات البسيطة للوصول إلى أي من خدماتنا الطلابية",
+    step1Title: "سجل أو ادخل",
+    step1Description: "أنشئ حساباً أو سجل دخولك للوصول إلى الخدمات",
+    step2Title: "اختر الخدمة",
+    step2Description: "حدد الخدمة المطلوبة من قائمتنا الشاملة",
+    step3Title: "املأ المعلومات",
+    step3Description: "قدم تفاصيل دقيقة لطلبك",
+    step4Title: "ادفع",
+    step4Description: "أكمل الدفع الآمن للخدمات المطبقة",
+    step5Title: "استلم الوثائق",
+    step5Description: "احصل على وثائقك في شكل ورقي أو إلكتروني",
+
+    // Contact
+    needHelp: "تحتاج مساعدة؟",
+    supportTeamDescription: "فريق الدعم لدينا هنا لمساعدتك في أي أسئلة أو مشاكل",
+    emailSupport: "دعم البريد الإلكتروني",
+    phoneSupport: "دعم الهاتف",
+    officeHours: "ساعات العمل",
+    availableDuringOfficeHours: "متاح خلال ساعات العمل",
+    officeHoursTime: "الأحد - الخميس، 9 صباحاً - 4 مساءً",
+    contactSupport: "اتصل بالدعم",
+
+    // Login & Register Forms
+    email: "البريد الإلكتروني",
+    password: "كلمة المرور",
+    confirmPassword: "تأكيد كلمة المرور",
+    fullName: "الاسم الكامل",
+    studentId: "رقم الطالب",
+    phoneNumber: "رقم الهاتف",
+    forgotPassword: "نسيت كلمة المرور؟",
+    dontHaveAccount: "ليس لديك حساب؟",
+    alreadyHaveAccount: "لديك حساب بالفعل؟",
+    signUp: "إنشاء حساب",
+    signIn: "تسجيل الدخول",
+    createAccount: "إنشاء حساب",
+    loginToAccount: "تسجيل الدخول إلى حسابك",
+    welcomeBack: "مرحباً بعودتك",
+    joinUs: "انضم إلينا اليوم",
+    enterEmail: "أدخل عنوان بريدك الإلكتروني",
+    enterPassword: "أدخل كلمة المرور",
+    enterFullName: "أدخل اسمك الكامل",
+    enterStudentId: "أدخل رقم الطالب",
+    enterPhoneNumber: "أدخل رقم هاتفك",
+    confirmYourPassword: "أكد كلمة المرور",
+    loginDescription: "ادخل إلى بوابة الطلاب لإدارة خدماتك الأكاديمية ووثائقك.",
+    registerDescription: "أنشئ حسابك للوصول إلى جميع الخدمات الطلابية وإدارة رحلتك الأكاديمية.",
+    orContinueWith: "أو تابع باستخدام",
+    sisLogin: "تسجيل دخول SIS",
+    backToHome: "العودة للرئيسية",
+
+    // Footer
+    universityFullName: "الجامعة المصرية اليابانية للعلوم والتكنولوجيا",
+    copyright: "© 2024 الجامعة المصرية اليابانية. جميع الحقوق محفوظة. | بوابة شؤون الطلاب",
+  },
+}
+
+export type Language = keyof typeof translations
+export type TranslationKey = keyof typeof translations.en
